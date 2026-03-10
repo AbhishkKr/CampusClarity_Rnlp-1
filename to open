@@ -1,0 +1,47 @@
+# Create a Virtual Environment (optional but recommended):
+
+# In the terminal, run:
+# bash
+# Copy code
+# python3 -m venv venv {terminal}-----
+# Activate the virtual environment:
+# bash
+# Copy code
+# source venv/bin/activate {terminal}---------
+# 2. Install Required Packages
+# Install dependencies from requirements.txt:
+# bash
+# Copy code
+# pip install -r requirements.txt {terminal}----------
+# 3. Run the Flask Application
+# Set Flask Environment Variables:
+
+# In the terminal, set the environment variables to tell Flask which file to run:
+# bash
+# Copy code
+# export FLASK_APP=app.py {terminal}---------
+# export FLASK_ENV=development  # Enables debugging {terminal}-------
+# Run the Application:
+
+# bash
+# Copy code
+# python app.py  {terminal}
+# Access the Application:
+
+# Open your browser and go to http://localhost:8081.
+# 4. Troubleshooting Tips
+# Port Issues: If port 8081 is already in use, change it in app.py:
+
+# python
+# Copy code
+# app.run(host='0.0.0.0', port=5000)
+# Then visit http://localhost:5000.
+
+# Database Errors: Ensure college_faq.db is in the same folder as app.py.
+
+
+
+#To run
+# cd ~/Documents/CampusClarity_Rnlp-1
+# python3 -m venv venv
+# source venv/bin/activate
